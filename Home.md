@@ -1,0 +1,1 @@
+Welcome to the ldbc_socialnet_bm wiki!
