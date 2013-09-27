@@ -20,7 +20,7 @@ _**person.csv**_
 
 _**place.csv**_
 
-id(Long) | name(String) | url(String) | type({"city", "country", "continent"})
+    id(Long) | name(String) | url(String) | type({"city", "country", "continent"})
 
 _**post.csv**_
 
