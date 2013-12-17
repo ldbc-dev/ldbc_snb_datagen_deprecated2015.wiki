@@ -1,0 +1,1 @@
+This Wiki describes the LDBC social network data generator.
