@@ -130,7 +130,7 @@ Afghanistan  Ab_Bazan  Ab Bazan  36.93333435058594  69.94999694824219
 Afghanistan  Ab_Daw  Ab Daw  36.25  71.16666412353516     
 Afghanistan  Ab_Gaj  Ab Gaj  36.98333358764648  72.69999694824219    
 
-smartPhonesProviders.txt 
+##smartPhonesProviders.txt 
 Contains the name of smarthphone providers.
 Used by UserAgentDictionary.java
 
