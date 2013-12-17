@@ -1,4 +1,3 @@
-#Dictionaries 
 
 ##browsersDic.txt 
 Contains the  name of the browser and its probability. Used to assign browsers to the persons based on the popularity probability.
