@@ -7,9 +7,7 @@ Used by BrowserDictionary.java
 Sample:
 
 Chrome  0.279 	
- 
 Internet Explorer  0.232 
-
 Firefox  0.422 
 
 ##companiesByCountry.txt 
