@@ -25,6 +25,7 @@ tice. This random noise is introduced in the generated data by creating a specia
 
 The next figure conceptually depicts the full data generation process.
 
+![SNDG execution overview](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/overview.jpg)
 
 
 
