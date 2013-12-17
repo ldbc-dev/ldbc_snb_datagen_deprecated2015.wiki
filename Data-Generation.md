@@ -23,5 +23,9 @@ erating edges between the most similar nodes in all the correlation dimensions i
 connections in a social network that the data model would not explain or make plausible, will occur in prac-
 tice. This random noise is introduced in the generated data by creating a special correlation dimension where a random function can be used as a similarity metric along with a uniform probability function.
 
+The next figure conceptually depicts the full data generation process.
+
+
+
 
 
