@@ -3,6 +3,7 @@ Contains the  name of the browser and its probability. Used to assign browsers t
 Used by BrowserDictionary.java
 
 Sample:
+
    | ----------------- | ----- |
    | Chrome            | 0.279 |   
    | Internet Explorer | 0.232 |   
