@@ -46,7 +46,7 @@ _**person_email_emailaddress.csv**_
 
 ### Relationship files
 
-_**comment_hasCreator_person.csv**_
+_**comment\_hasCreator\_person.csv**_
 
     Comment.id(Long) | Person.id(Long)    
 
