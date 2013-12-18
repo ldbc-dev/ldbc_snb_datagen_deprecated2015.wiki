@@ -2,35 +2,35 @@ The Social Network Data Generator will create the following files
 
 ### Node files
 
-_**comment.csv**_
+**comment.csv**
 
     id(Long) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | content(String)    
 
-_**forum.csv**_
+**forum.csv**
 
     id(Long) | title(String) | creationDate(DateTime)    
 
-_**organisation.csv**_
+**organisation.csv**
 
     id(Long) | type({"university", "company"}) | name(String) | url(String)    
 
-_**person.csv**_
+**person.csv**
 
     id(Long) | firstName(String) | lastName(String) | gender(String) | birthday(Date) | creationDate(DateTime) | locationIP(String) | browserUsed(String)    
 
-_**place.csv**_
+**place.csv**
 
     id(Long) | name(String) | url(String) | type({"city", "country", "continent"})
 
-_**post.csv**_
+**post.csv**
 
     id(Long) | imageFile(String) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | language(String) | content(String)
 
-_**tagclass.csv**_
+**tagclass.csv**
 
     id(Long) | name(String) | url(String)    
 
-_**tag.csv**_
+**tag.csv**
 
     id(Long) | name(String) | url(String)    
 
@@ -40,92 +40,92 @@ _**tag.csv**_
 
     Person.id(Long) | language(Long)    
 
-_**person_email_emailaddress.csv**_
+**person_email_emailaddress.csv**
 
     Person.id(Long) | email(Long)    
 
 ### Relationship files
 
-_**comment\\_hasCreator\\_person.csv**_
+**comment_hasCreator_person.csv**
 
     Comment.id(Long) | Person.id(Long)    
 
-_**comment_isLocatedIn_place.csv**_
+**comment_isLocatedIn_place.csv**
 
     Comment.id(Long) | Place.id(Long)    
 
-_**comment_replyOf_comment.csv**_
+**comment_replyOf_comment.csv**
 
     Comment.id(Long) | Comment.id(Long)    
 
-_**comment_replyOf_post.csv**_
+**comment_replyOf_post.csv**
 
     Comment.id(Long) | Post.id(Long)    
 
-_**forum_containerOf_post.csv**_
+**forum_containerOf_post.csv**
 
     Forum.id(Long) | Post.id(Long)    
 
-_**forum_hasMember_person.csv**_
+**forum_hasMember_person.csv**
 
     Forum.id|Person.id|joinDate    
 
-_**forum_hasModerator_person.csv**_
+**forum_hasModerator_person.csv**
 
     Forum.id(Long) | Person.id(Long)    
 
-_**forum_hasTag_tag.csv**_
+**forum_hasTag_tag.csv**
 
     Forum.id(Long) | Tag.id(Long)    
 
-_**person_hasInterest_tag.csv**_
+**person_hasInterest_tag.csv**
 
     Person.id(Long) | Tag.id(Long)    
 
-_**person_isLocatedIn_place.csv**_
+**person_isLocatedIn_place.csv**
 
     Person.id(Long) | Place.id(Long)    
 
-_**person_knows_person.csv**_
+**person_knows_person.csv**
 
     Person.id(Long) | Person.id(Long)    
 
-_**person_likes_post.csv**_
+**person_likes_post.csv**
 
     Person.id(Long) | Post.id(Long) | creationDate(DateTime)    
 
-_**person_studyAt_organisation.csv**_
+**person_studyAt_organisation.csv**
 
     Person.id(Long) | Organisation.id(Long) | classYear(Integer)    
 
-_**person_workAt_organisation.csv**_
+**person_workAt_organisation.csv**
 
     Person.id(Long) | Organisation.id(Long) | workFrom(Integer)    
 
-_**place_isPartOf_place.csv**_
+**place_isPartOf_place.csv**
 
     Place.id(Long) | Place.id(Long)    
 
-_**post_hasCreator_person.csv**_
+**post_hasCreator_person.csv**
 
     Post.id(Long) | Person.id(Long)    
 
-_**post_hasTag_tag.csv**_
+**post_hasTag_tag.csv**
 
     Post.id(Long) | Tag.id(Long)    
 
-_**post_isLocatedIn_place.csv**_
+**post_isLocatedIn_place.csv**
 
     Post.id(Long) | Place.id(Long)
 
-_**tagclass_isSubclassOf_tagclass.csv**_
+**tagclass_isSubclassOf_tagclass.csv**
 
     TagClass.id|TagClass.id    
 
-_**tag_hasType_tagclass.csv**_
+**tag_hasType_tagclass.csv**
 
     Tag.id(Long) | TagClass.id(Long)    
 
-_**organisation_isLocatedIn_place.csv**_
+**organisation_isLocatedIn_place.csv**
 
     Organisation.id(Long) | Place.id(Long)    
