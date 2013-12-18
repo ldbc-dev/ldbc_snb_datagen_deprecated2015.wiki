@@ -3,11 +3,11 @@ Contains the  name of the browser and its probability. Used to assign browsers t
 Used by BrowserDictionary.java
 
 Sample:
-
+```
     Chrome            | 0.279 |  
     Internet Explorer | 0.232 |  
     Firefox           | 0.422 |  
-
+```
 ##companiesByCountry.txt 
 Contains the country and the name of a company for that country. Used to give a workplace to the persons corresponding to its homeland if available.
 Used by CompanyDictionary.
