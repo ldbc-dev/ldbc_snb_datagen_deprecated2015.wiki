@@ -113,7 +113,7 @@ Sample:
 Aland_Islands  Aland University of Applied Sciences  Mariehamn    
 Abkhazia       Abkhazian State University            Sukhumi    
 Afghanistan    Paktia University                     Gardez    
-Afghanistan    Baghlan University                    Puli\_Khumri   
+Afghanistan    Baghlan University                    Puli_Khumri   
 ```
 
 ##languagesByCountry.txt 
