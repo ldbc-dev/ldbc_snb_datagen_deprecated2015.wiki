@@ -110,13 +110,11 @@ Used by OrganizationsDictionary,java (all data) and LocationDictionary.java (the
 Sample:
 
 ```
-Åland_Islands  Åland University of Applied Sciences  Mariehamn    
+Aland_Islands  Aland University of Applied Sciences  Mariehamn    
 Abkhazia       Abkhazian State University            Sukhumi    
-Afghanistan    Paktia University                     Gardēz    
+Afghanistan    Paktia University                     Gardez    
 Afghanistan    Baghlan University                    Puli\_Khumri   
-
-``` 
-
+```
 
 ##languagesByCountry.txt 
 [Work In Progress] Contains the name of the country and a list of language data: the ISO 639-1 code, * if it is a official language and the speaker percentage (0 if unknown). Used to assign languages of its country to the user.
