@@ -143,13 +143,30 @@ randomIP in the summer season and another in normal season.
 * The language of the post (attribute language) exists only for text posts. It is selected randomly from
 the set of languages the creator of the post speaks (path hasCreator.speaks)   
 * The image file of a post (attribute imageFile) exists only for image posts. The value of the attribute is
-a text with pattern “photo[number].jpg”   
+a text with pattern “photo[number].jpg”.   
 * The value for attribute isLocatedIn is the country associated with the post’s locationIP.   
 * The values for attribute hasTag are selected from the list of user’s tags (through path HasCreator.hasInterest).   
 Each tag has a 1/5 chance of being selected except one selected to force a non empty set. The number
 of tags for a post is in the range [1, |T|] where T is the number of user’s tags.   
 
 ###Comment
+
+* A comment’s identifier id is an integer, assigned in a sequential manner to a comment.   
+* A random friend or member of the forum is selected as the creator of the comment (attribute hasCre-
+ator).   
+* The creationDate of a comment is a random date between the last comment of the base post creation-
+Date (path replyOf.creationDate) and replyOf.creationDate + one day.   
+* The value of attribute browserUsed is the browser used by the creator of the comment (path chain
+hasCreator.browserUsed).   
+* Attribute locationIP is correlated to the creator’s country but there are certain chances to have a
+randomIP in the summer season and another in normal season.   
+* The content of a comment (attribute content) is a fraction from the abstracts of the tags available in
+dictionary tagText.   
+* The value for attribute isLocatedIn is the country associated with the comment’s locationIP.   
+* There is a probability of  1 / (|N | + 1) where N is the number of created comments, to be replies of the
+original post (attribute replyOf to a post).    
+* In a similar manner, there is a probability of 1 / (|N | + 1) where N is the number of of created comments, to be replies of the original comment (attribute replyOf to a comment).    
+
 ###Organization
 ###Tag
 ###TagClass
