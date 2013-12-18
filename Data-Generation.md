@@ -130,6 +130,25 @@ knows.hasInterest).
 number of posts connected to a forum is a random number between 1 and 20.   
 
 ###Post
+* A post’s identifier (id) is an integer, assigned in a sequential manner to a post.   
+* For each user and for each month a certain amount of posts are generated as defined in the private
+parameter file. The user and the generated posts are connected using the hasCreator attribute.   
+* The creationDate of a post is a random date between the post’s creator creationDate (path hasCre-
+ator.creationDate) and endYear.   
+* The value of attribute browserUsed is the browser used by the creator of the post (path chain hasCre-
+ator.browserUsed).   
+* Attribute locationIP is correlated to the creator’s country but there are certain chances to have a
+randomIP in the summer season and another in normal season.   
+* The content of a post (attribute content) is a fraction from the abstracts of the tags available in dictionary tagText.   
+* The language of the post (attribute language) exists only for text posts. It is selected randomly from
+the set of languages the creator of the post speaks (path hasCreator.speaks)   
+* The image file of a post (attribute imageFile) exists only for image posts. The value of the attribute is
+a text with pattern “photo[number].jpg”   
+* The value for attribute isLocatedIn is the country associated with the post’s locationIP.   
+* The values for attribute hasTag are selected from the list of user’s tags (through path HasCreator.hasInterest).   
+Each tag has a 1/5 chance of being selected except one selected to force a non empty set. The number
+of tags for a post is in the range [1, |T|] where T is the number of user’s tags.   
+
 ###Comment
 ###Organization
 ###Tag
