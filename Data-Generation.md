@@ -174,8 +174,29 @@ original post (attribute replyOf to a post).
 * The names for universities and companies are obtained from the dictionaries institutesCityByCountry and CompaniesByCountry.   
 
 ###Tag
+* A tag’s identifier id is an integer, assigned in a sequential manner to a tag.   
+* Tag names are obtained from the dicTag dictionary.   
+* Tags are associated to tag classes (attribute hasType) through the dicTag.txt dictionary.   
+
 ###TagClass
+* A tag-class has an integer identifier id, assigned to it in a sequential manner.   
+* Tag-class names are obtained from the tagClasses dictionary.   
+* The taxonomies of tag-classes are obtained from the tagHierarchy and are captured in the isSubClassOf attribute.   
+
 ###Place
+
+* A place has an identifier id that is an integer, assigned in a sequential manner to it.   
+* There are three types of places: city, country and continent. The countries, continents and its hierarchy
+are extracted from dictionary dicLocation.txt. The cities and its hierarchy with countries are
+extracted from institutesCityByCountry.txt. This extraction is done in the start-up process of
+the generator creating a set of countries and cities available to be assigned. However not all of them
+may be used in the generation process.   
+* The names of continents, countries and cities are obtained from the dicLocation for the first two and
+from the popularPlacesByCountry dictionary for the last (values for attribute name).   
+* The relationship isPartOf between two places is obtained from the dicLocation and popularPlaces-
+ByCountry dictionaries. It defines a hierarchy of places (i.e, London is part of UK, UK is part of
+Europe) and is obtained by DBPedia.   
+
 
 ##Implementation
 
