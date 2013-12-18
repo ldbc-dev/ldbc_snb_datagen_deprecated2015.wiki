@@ -1,0 +1,1 @@
+The SNDG can generate the data in two formats: CSV and RDF (Turtle or N3).
