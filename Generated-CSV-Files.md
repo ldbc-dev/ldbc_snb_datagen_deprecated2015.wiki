@@ -36,7 +36,7 @@ _**tag.csv**_
 
 ### Property files
 
-_**person\_speaks\_language.csv**_
+**person\_speaks\_language.csv**
 
     Person.id(Long) | language(Long)    
 
