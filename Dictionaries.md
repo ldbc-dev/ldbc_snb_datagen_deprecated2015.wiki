@@ -113,7 +113,8 @@ Sample:
 Åland_Islands  Åland University of Applied Sciences  Mariehamn    
 Abkhazia       Abkhazian State University            Sukhumi    
 Afghanistan    Paktia University                     Gardēz    
-Afghanistan    Baghlan University                    Puli_Khumri   
+Afghanistan    Baghlan University                    Puli\_Khumri   
+
 ``` 
 
 
