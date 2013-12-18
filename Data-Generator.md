@@ -4,5 +4,5 @@ The LDBC Social Network Dataset Generator (SNDG) is the responsible of providing
 
 * **[Data Schema](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Data-Schema)**
 * **[Data Generation Process](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Data-Generation)**
-* **Data Output**
+* **[Data Output](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Data-Output)**
 
