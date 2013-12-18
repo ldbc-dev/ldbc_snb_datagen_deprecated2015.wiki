@@ -93,6 +93,7 @@ Used to assign a first name to the user according to the gender and age.
 Used by NamesDictionary.java
 
 Sample:
+
 ```
 Abkhazia  Diana            0  0  1    
 Abkhazia  Maya             0  0  1    
@@ -107,6 +108,7 @@ Used to create the country->city hierarchy and to assign to the user a universit
 Used by OrganizationsDictionary,java (all data) and LocationDictionary.java (the country->city data) 
 
 Sample:
+
 ```
 Åland_Islands  Åland University of Applied Sciences  Mariehamn    
 Abkhazia       Abkhazian State University            Sukhumi    
@@ -120,6 +122,7 @@ Afghanistan    Baghlan University                    Puli_Khumri
 Used by LanguageDictionary.java
 
 Sample:
+
 ```
 Aruba                es 12.6  en 7.7  nl * 5.8     
 Antigua and Barbuda  en * 0    
@@ -131,6 +134,7 @@ Contains the country name, the location name, the location name with spaces, lat
 Used by PopularPlacesDictionary.java.
 
 Sample:
+
 ```
 Afghanistan  Ab-Kol    Ab-Kol    36.22000122070312  68.5     
 Afghanistan  Ab_Bazan  Ab Bazan  36.93333435058594  69.94999694824219     
@@ -142,6 +146,7 @@ Contains the name of smarthphone providers.
 Used by UserAgentDictionary.java
 
 Sample:
+
 ```
 IPhone    
 IPad    
@@ -155,6 +160,7 @@ Contains the number of appearances of the last name, the country name and the la
 Used by NamesDicationary.java
 
 Sample:
+
 ```
 2,Abkhazia,Gurtskaya    
 1,Abkhazia,Kopitseva    
@@ -168,6 +174,7 @@ Contains the tagClassId, the name and the rdf label. Used to serialize the name 
 Used by TagDictionary.java
 
 Sample:
+
 ```
 0	Thing	thing   
 1	BasketballLeague basketball league    
@@ -182,6 +189,7 @@ Contains the base tagClassId and the parent tagClassId. Used to build the tag hi
 Used by TagDictionary.java
 
 Sample:
+
 ```
 19	179    
 136	338     
@@ -221,6 +229,7 @@ Sample:
 Not Used but no tdeleted yet. Contains the name of the university, the country and a cumulative percentage.
 
 Sample:
+
 ```
 University of Cambridge  United_Kingdom  100    
 Harvard University       United_States   99.18     
@@ -232,6 +241,7 @@ Contained in the folder resources/ipaddrByCountries there ara a list of files na
 Each file contains a list of IP from the country.
 
 Sample of ad.zone (Andorra):
+
 ```
 85.94.160.0/19    
 91.187.64.0/19     
