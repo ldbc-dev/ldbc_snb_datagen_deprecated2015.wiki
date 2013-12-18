@@ -168,6 +168,11 @@ original post (attribute replyOf to a post).
 * In a similar manner, there is a probability of 1 / (|N | + 1) where N is the number of of created comments, to be replies of the original comment (attribute replyOf to a comment).    
 
 ###Organization
+* An organization’s identifier id is an integer, assigned in a sequential manner to the organization.   
+* The type of an organization (attribute type) can be either a university or company. Organizations
+(universities and companies) are generated according to the generation of persons. Specifically, to allow correlations: Person-isLocatedIn-City, Person-studyAt-University-City, Person-workAt-Company-Country.   
+* The names for universities and companies are obtained from the dictionaries institutesCityByCountry and CompaniesByCountry.   
+
 ###Tag
 ###TagClass
 ###Place
