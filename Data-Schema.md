@@ -3,10 +3,22 @@ their relationships and their attributes. In the case of the LDBC SNDG, the data
 
 ![Data Schema UML](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/sndg_uml.png)
 
-**_Person_**
+## **_Person_**
 
 Persons represent avatars of real world people
-and these are created when a person joins the network. These avatars record information regarding the real world person the avatar represents, as well as network information. Attributes _firstName_, _lastName_, _gender_, _birthday_, _email_ and _speaks_ fall into the first category whereas _browserUsed_, _locationIP_, _creationDate_ fall into the second. The first time a person connects to the Social Network registers the IP address and the browser used. A person has one or more email addresses, speak one or more languages that are official or commonly spoken in her country, or even foreign languages. Persons in the social graph are connected to others by establishing friendships. The facts that a person may know and follow zero or more persons, are recorded by the relationships knows (symmetric relationship) and follows. Each person is _locatedIn_ a city. 
+and these are created when a person joins the social network. These avatars contain information regarding the real world person the avatar represents, as well as network information related to the avatar creation process. 
+### Attributes 
+* _firstName_ : 
+* _lastName_ :
+* _gender_ :
+* _birthday_ :
+* _email_ : 
+* _speaks_ :
+* _browserUsed_ :
+* _locationIP_ : 
+* _creationDate_ : 
+
+The first time a person connects to the Social Network registers the IP address and the browser used. A person has one or more email addresses, speak one or more languages that are official or commonly spoken in her country, or even foreign languages. Persons in the social graph are connected to others by establishing friendships. The facts that a person may know and follow zero or more persons, are recorded by the relationships knows (symmetric relationship) and follows. Each person is _locatedIn_ a city. 
 
 **_City_, _Country_ and _Continent_**
 
