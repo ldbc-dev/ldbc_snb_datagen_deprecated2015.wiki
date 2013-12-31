@@ -30,14 +30,14 @@ The SNDG schema records the regional correlation between the entities using the 
 
 ## **_University_ and _Company_**
 
-Entites _University_ and _Company_ are classes of _Organization_. 
+Entites _University_ and _Company_ are sub-concepts of _Organization_. 
 ### Attributes
 * _name_ : The name of the organization. 
 
 Persons are connected to universities and companies by means of relations **_studyAt_** and **_workAt_**, which represent the organizations where the persons have studied and worked at respectively. Thes relations can have a cardinality of zero or more. 
 
 ### Attributes of _studyAt_
-
+* sta
 ### Attributes of _workAt_
 
 The **_studyAt_** relation records the graduation year, while _workAt_ records the year the person started working for the company. _University_ and _Company_ are sub-entities of _Organization_ and each _isLocatedIn_ a _City_ and a _Country_ respectively. 
