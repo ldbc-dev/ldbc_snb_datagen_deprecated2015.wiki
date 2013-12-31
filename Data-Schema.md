@@ -24,8 +24,9 @@ The first time a person connects to the Social Network, it registers the IP addr
 
 Entities _City_, _Country_ and _Continent_ are defined as sub-concepts of _Place_.
 ### Atributes
-* 
- The SNDG schema records the regional correlation between the entities using the transitive _partOf_ relationship.
+* _name_ : The name of the place.
+
+The SNDG schema records the regional correlation between the entities using the transitive _partOf_ relationship. That is, a city is part of a country, whereas a country is part of a continent.
 
 ## **_University_ and _Company_**
 
