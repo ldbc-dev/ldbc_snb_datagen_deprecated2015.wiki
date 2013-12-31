@@ -26,11 +26,21 @@ Entities _City_, _Country_ and _Continent_ are defined as sub-concepts of _Place
 ### Atributes
 * _name_ : The name of the place.
 
-The SNDG schema records the regional correlation between the entities using the transitive _partOf_ relationship. That is, a city is part of a country, whereas a country is part of a continent.
+The SNDG schema records the regional correlation between the entities using the transitive **_partOf_** relationship. That is, a city is part of a country, whereas a country is part of a continent.
 
 ## **_University_ and _Company_**
 
-A person has studied (relation _studyAt_) and worked (relation workAt) at zero or more universities and companies respectively. The _studyAt_ relation records the graduation year, while _workAt_ records the year the person started working for the company. _University_ and _Company_ are sub-entities of _Organization_ and each _isLocatedIn_ a _City_ and a _Country_ respectively. 
+Entites _University_ and _Company_ are classes of _Organization_. 
+### Attributes
+* _name_ : The name of the organization. 
+
+Persons are connected to universities and companies by means of relations **_studyAt_** and **_workAt_**, which represent the organizations where the persons have studied and worked at respectively. Thes relations can have a cardinality of zero or more. 
+
+### Attributes of _studyAt_
+
+### Attributes of _workAt_
+
+The **_studyAt_** relation records the graduation year, while _workAt_ records the year the person started working for the company. _University_ and _Company_ are sub-entities of _Organization_ and each _isLocatedIn_ a _City_ and a _Country_ respectively. 
 
 ## **_Tag_, _Forum_, _Post_, _Comment_ and _Moderator_**
 
