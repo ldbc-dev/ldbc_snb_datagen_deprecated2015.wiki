@@ -34,13 +34,13 @@ Entites _University_ and _Company_ are sub-concepts of _Organization_.
 ### Attributes
 * _name_ : The name of the organization. 
 
-Persons are connected to universities and companies by means of relations **_studyAt_** and **_workAt_**, which represent the organizations where the persons have studied and worked at respectively. Thes relations can have a cardinality of zero or more. 
+Persons are connected to universities and companies by means of relations **_studyAt_** and **_workAt_**, which represent the organizations where the persons have studied and worked at respectively. These relations can have a cardinality of zero or more. _University_ and _Company_ are located in a city and a country respectively, which is represented by means of the _isLocatedIn_ relations. 
 
 ### Attributes of _studyAt_
-* sta
-### Attributes of _workAt_
+* _classYear_ : The graduation year of the person.
 
-The **_studyAt_** relation records the graduation year, while _workAt_ records the year the person started working for the company. _University_ and _Company_ are sub-entities of _Organization_ and each _isLocatedIn_ a _City_ and a _Country_ respectively. 
+### Attributes of _workAt_
+* _workFrom_: The year the person started to work at the company.
 
 ## **_Tag_, _Forum_, _Post_, _Comment_ and _Moderator_**
 
