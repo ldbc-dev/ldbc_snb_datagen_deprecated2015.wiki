@@ -8,10 +8,10 @@ their relationships and their attributes. In the case of the LDBC SNDG, the data
 Persons represent avatars of real world people
 and these are created when a person joins the social network. These avatars contain information regarding the real world person the avatar represents, as well as network information related to the avatar creation process. 
 ### Attributes 
-* _firstName_ : 
-* _lastName_ :
-* _gender_ :
-* _birthday_ :
+* _firstName_ : The first name of the person.
+* _lastName_ : The last name of the person.
+* _gender_ : The gender of the person.
+* _birthday_ : The birthday of the person.
 * _email_ : 
 * _speaks_ :
 * _browserUsed_ :
