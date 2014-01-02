@@ -8,13 +8,13 @@ their relationships and their attributes. In the case of the LDBC SNDG, the data
 City is a sub-class of a Place, and represents a city of the real world.
 
 ## **Comment**
-Comment is a sub-class of a Message, and represents a comment to a post.
+Comment is a sub-class of a Message, and represents a comment of a person to an existing post.
 
 ### Attributes
-* content: Contains the content of the comment.
+* content: Contains the textual content of the comment.
 
 ## **Company**
-Company is a sub-class of an Organization, and represents a company where people can work at.
+Company is a sub-class of an Organization, and represents a company where persons work.
 
 ## **Continent**
 Continent is a sub-class of a Place, and represents a continent of the real world.
@@ -23,14 +23,14 @@ Continent is a sub-class of a Place, and represents a continent of the real worl
 Continent is a sub-class of a Place, and represents a continent of the real world.
 
 ## **Forum**
-Forum represents a forum where persons and join and post messages.
+Forum represents a forum where persons and join and post messages about a topic.
 
 ### Atributes
 *  title: The title of the forum.
 *  creationDate: The date when the forum was created.
 
 ## **Message**
-Message is an interface that represents a message.
+Message is an interface that represents a message created by a person.
 
 ### Attributes
 *  browserUsed: The browser used by the Person to create the message.
@@ -64,7 +64,7 @@ Place represents a place in the world.
 *  name: The name of the place.
 
 ## **Post**
-Post is a sub-class of Message to be posted in a forum.
+Post is a sub-class of Message to be posted in a forum. Posts are created by persons into the forums where they belong.
 
 ### Attributes
 *  content: The textual content of the post.
