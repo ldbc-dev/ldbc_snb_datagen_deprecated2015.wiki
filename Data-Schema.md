@@ -106,7 +106,8 @@ University is a sub-class of Organization, and represents an institution where p
 ## **workAt**
 
 
------------------------------------------------
+----------------------------------------------
+# OLD
 ## **_Person_**
 
 The first time a person connects to the Social Network, it registers the IP address and the browser used. A person has one or more email addresses, speak one or more languages that are official or commonly spoken in her country, or even foreign languages. Persons in the social graph are connected to others by establishing friendships. The facts that a person may know and follow zero or more persons, are recorded by the **_knows_** (symmetric relationship) and **_follows_** relationships. Each person is **_locatedIn_** a city, which represents the city where he/she lives. 
