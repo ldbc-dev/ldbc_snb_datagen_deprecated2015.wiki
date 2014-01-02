@@ -2,21 +2,112 @@ The data schema of a benchmark defines the structure of the data generated in te
 their relationships and their attributes. In the case of the LDBC SNDG, the dataset generated represents a snapshot of the activity of a social network for a period of time. The following figure describes the schema of the data generated using UML.
 
 ![Data Schema UML](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/sndg_uml.png)
+# Entities
 
-## **_Person_**
+## **City**
+City is a sub-class of a Place, and represents a city of the real world.
 
-Persons represent avatars of real world people
+## **Comment**
+Comment is a sub-class of a Message, and represents a comment to a post.
+
+### Attributes
+* content: Contains the content of the comment.
+
+## **Company**
+Company is a sub-class of an Organization, and represents a company where people can work at.
+
+## **Continent**
+Continent is a sub-class of a Place, and represents a continent of the real world.
+
+## **Country**
+Continent is a sub-class of a Place, and represents a continent of the real world.
+
+## **Forum**
+Forum represents a forum where persons and join and post messages.
+
+### Atributes
+*  title: The title of the forum.
+*  creationDate: The date when the forum was created.
+
+## **Message**
+Message is an interface that represents a message.
+
+### Attributes
+*  browserUsed: The browser used by the Person to create the message.
+*  creationData: The date the message was created.
+*  locationIP: The IP of the location from which the message was created.
+
+## **Organization**
+Organization represents an institution of the real world.
+
+### Attributes
+*  name: The name of the organization.
+
+## **Person**
+Person represents avatars of real world people
 and these are created when a person joins the social network. These avatars contain information regarding the real world person the avatar represents, as well as network information related to the avatar creation process. 
 ### Attributes 
-* _firstName_ : The first name of the person.
-* _lastName_ : The last name of the person.
-* _gender_ : The gender of the person.
-* _birthday_ : The birthday of the person.
-* _email_ : The set of emails the person has.
-* _speaks_ : The set of languages the person speaks.
-* _browserUsed_ : The browser used by the person when he/she registered to the social network.
-* _locationIP_ : The IP of the location from which the person was registered to the social network.
-* _creationDate_ : The date of creation of the person in the social network.
+* firstName: The first name of the person.
+* lastName : The last name of the person.
+* gender : The gender of the person.
+* birthday : The birthday of the person.
+* email : The set of emails the person has.
+* speaks : The set of languages the person speaks.
+* browserUsed : The browser used by the person when he/she registered to the social network.
+* locationIP : The IP of the location from which the person was registered to the social network.
+* creationDate : The date of creation of the person in the social network.
+
+## **Place**
+Place represents a place in the world.
+
+### Attributes
+*  name: The name of the place.
+
+## **Post**
+Post is a sub-class of Message to be posted in a forum.
+
+### Attributes
+*  content: The textual content of the post.
+*  language: The language of the post.
+*  imageFile: An image file attached to the post.
+ 
+## **Tag**
+Tag represents a topic or a concept.
+
+### Attributes
+*  name: The name identifying the tag.
+
+## **TagClass**
+TagClass represents a class or a category used to build a hierarchy of tags.
+
+### Attributes
+*  name: The name of the class.
+
+## **University**
+University is a sub-class of Organization, and represents an institution where people can study.
+
+# Relationships
+
+## **containerOf**
+## **follows**
+## **hasCreator**
+## **hasModerator**
+## **hasTag**
+## **hastInterest**
+## **hastMember**
+## **hasType**
+## **isLocatedIn**
+## **isPartOf**
+## **isSubclassOf**
+## **knows**
+## **likes**
+## **replyOf**
+## **studyAt**
+## **workAt**
+
+
+-----------------------------------------------
+## **_Person_**
 
 The first time a person connects to the Social Network, it registers the IP address and the browser used. A person has one or more email addresses, speak one or more languages that are official or commonly spoken in her country, or even foreign languages. Persons in the social graph are connected to others by establishing friendships. The facts that a person may know and follow zero or more persons, are recorded by the **_knows_** (symmetric relationship) and **_follows_** relationships. Each person is **_locatedIn_** a city, which represents the city where he/she lives. 
 
