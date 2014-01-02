@@ -88,18 +88,58 @@ University is a sub-class of Organization, and represents an institution where p
 
 # Relationships
 
-## **containerOf**
-## **follows**
-## **hasCreator**
-## **hasModerator**
-## **hasTag**
-## **hastInterest**
-## **hastMember**
-## **hasType**
-## **isLocatedIn**
-## **isPartOf**
-## **isSubclassOf**
-## **knows**
+## **containerOf[Forum->Post]**
+A directed relationship used to model those Posts contained by a forum.
+
+## **follows[Person->Person]**
+A directed relationship used to model those persons followed by a person.
+
+## **hasCreator[Message->Person]**
+A directed relationship used to model the person that created a message.
+
+## **hasInterest[Person->Tag]**
+A directed relationship used to model the interesting tags for a person.
+
+## **hasMember[Forum->Person]**
+A directed relationship used to model the members of a forum.
+### Attributes
+*  joinDate: The date when the person joined the forum.
+
+## **hasModerator[Forum->Person]**
+A directed relationship used to model the person that is the moderator of a forum.
+
+## **hasTag[Post->Post]**
+A directed relationship used to model the tags identifying the topics of a post.
+
+## **hasTag[Forum->Tag]**
+A directed relationship used to model the tags identifying the topics of a forum.
+
+## **hasType[Tag->TagClass]**
+A directed relationship used to model the classes of a tag.
+
+## **isLocatedIn[Company->Country]**
+A directed relationship used to model the the countries where a company operates.
+
+## **isLocatedIn[Message->Country]**
+A directed relationship used to model the country from where a message has been post.
+
+## **isLocatedIn[Person->City]**
+A directed relationship used to model the city where a person lives.
+
+## **isLocatedIn[University->City]**
+A directed relationship used to model the cities where a university is present.
+
+## **isPartOf[City->Country]**
+A directed relationship used to model the country where a city belongs to.
+
+## **isPartOf[Country->Continent]**
+A directed relationship used to model the continent where a country belongs to.
+
+## **isSubclassOf[TagClass->TagClass]**
+A directed relationship used to model the hierarchy of classes.
+
+## **knows[Person<->Person]**
+An undirected relationship used to model the friendship relationships between persons.
 ## **likes**
 ## **replyOf**
 ## **studyAt**
