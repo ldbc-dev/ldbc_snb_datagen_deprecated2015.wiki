@@ -5,10 +5,10 @@ their relationships and their attributes. In the case of the LDBC SNDG, the data
 # Entities
 
 ## **City**
-City is a sub-class of a Place, and represents a city of the real world.
+City is a sub-class of a Place, and represents a city of the real world. City entities are used to specify where persons leave, as well where organizations such as universities operate.
 
 ## **Comment**
-Comment is a sub-class of a Message, and represents a comment of a person to an existing message.
+Comment is a sub-class of a Message, and represents a comment of a person to an existing message. Comment represent the messages people write to answer the posts or other comments published by people in a social network.
 
 ### Attributes
 * content: Contains the textual content of the comment.
@@ -23,7 +23,7 @@ Continent is a sub-class of a Place, and represents a continent of the real worl
 Continent is a sub-class of a Place, and represents a continent of the real world.
 
 ## **Forum**
-Forum represents a forum where persons and join and post messages about a topic.
+Forum represents a group where persons join and post messages about a topic.
 
 ### Atributes
 *  title: The title of the forum.
@@ -72,7 +72,7 @@ Post is a sub-class of Message to be posted in a forum. Posts are created by per
 *  imageFile: An image file attached to the post.
  
 ## **Tag**
-Tag represents a topic or a concept.
+Tag represents a topic or a concept. Tags are used to specify the topics of forums and posts, as well as the topics which a person is interested in.
 
 ### Attributes
 *  name: The name identifying the tag.
