@@ -8,24 +8,24 @@ a bijection that assigns to each value in a dictionary a unique rank between 1 a
 
 ##Graph Generation
 
-The SNDG generates correlated and highly connected graph data by first creating the nodes of the graph and then creating the edges between the nodes. A degree distribution function is used to guide the edge generation process by determining the number of descendants that a node will have. It has been observed that in a number of real social networks, the amount of edges that start from a node, follows a power law distribution. Furthermore, the in real social networks, similar entities (people with similar interests or that studied at the same place) tend to be connected. Finally, people with a larger number of friends have a higher activity, and hence post more photos and comment to a larger number of posts. Hence, the SNDG generation process is designed to capture all these characteristics.
-
-A naive approach would be to compare each person to any other person to see if the two nodes are similar and create an edge between them if so. These approach would lead to a quadratic computational cost on the number of persons of the graph and lead to inefficient data accesses due to a poor locality, so the generation algorithm would only be fast as long as the data fits in RAM (to avoid a random I/O access pattern). However, the use of data correlation provides a solution to this problem: the probability that two persons are connected is typically skewed with respect to some similarity between the persons. That is, for a person n and for a small set of persons that are somehow similar to it, there is a high connectivity probability, whereas for most other persons, this probability is quite low. This knowledge can be exploited by a data generator by identifying correlation dimensions.
-
-Given a function M(x) : n → [0, ∞] that gives a score to a person, with the characteristic that two similar persons will have similar scores, we can sort all the persons by function N and compare a person n against only the W neighboring persons in the sorted array. The consequence of this approach is that the similar nodes are grouped together, and consequently, the larger the distance between two nodes indicates a monotonic increase in their similarity difference. In order to choose the nodes to connect, SNDG uses a geometric probability distribution that provides a probability for picking persons to connect with that are between 1 and W positions apart in the similarity ranking. The advantage of this window shortcut is that after sorting the data, it allows SNDG to generate edges using a fully sequential access pattern that needs little RAM resources since it only buffers W persons.
-Similarity functions and probability distribution functions over ranked distance drive what kind of persons
-will be connected with an edge, not how many. As state above, the number of friends of a person is determined by a power-law distribution. The edges that will be connected to a person n, are selected by
-randomly picking the required number of edges according to the correlated probability distributions as discussed before. In the case that multiple correlations exist, another probability function is used to divide the intended number of edges between the various correlation dimensions. Thus, SNDG has a power-law distributed node degree, and a predictable (but not fixed) average split between the reasons for creating edges.
-Another parameter that is taken into consideration when generating the graph is random dimension. Gen-
-erating edges between the most similar nodes in all the correlation dimensions is very restrictive: unlikely
-connections in a social network that the data model would not explain or make plausible, will occur in prac-
-tice. This random noise is introduced in the generated data by creating a special correlation dimension where a random function can be used as a similarity metric along with a uniform probability function.
-
-The next figure conceptually depicts the full data generation process.
+The figure below conceptually depicts the full data generation process.
+The SNDG generates correlated and highly connected graph data by first creating the nodes of the graph and then creating the edges between the nodes. A degree distribution function is used to guide the edge generation process by determining the number of descendants that a node will have. It has been observed that in a number of real social networks, the amount of edges that start from a node, follows a power law distribution. Furthermore, the in real social networks, similar entities (people with similar interests or that studied at the same place) tend to be connected. Finally, people with a larger number of friends have a higher activity, and hence post more photos and comment to a larger number of posts. Hence, the SNDG generation process is designed to capture all these characteristics. 
 
 ![SNDG execution overview](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/overview.jpg)
 
-###Person
+## Edge Generation
+
+One of the key features of SNDG is the generation of edges though correlation dimensions. In real graphs, edges are not random but they arise driven mainly by the affinities between persons. A naive approach would be to compare each person to any other person in order to see if the two persons are similar and create an edge between them if so. These approach would lead to a quadratic computational cost on the number of persons of the graph and lead to inefficient data accesses due to a poor locality, so the generation algorithm would only be fast as long as the data fits in RAM (to avoid a random I/O access pattern). However, the use of data correlation provides a solution to this problem: the probability that two persons are connected is typically skewed with respect to some similarity between the persons. That is, for a person n and for a small set of persons that are somehow similar to it, there is a high connectivity probability, whereas for most other persons, this probability is quite low. This knowledge can be exploited by a data generator by identifying correlation dimensions.
+
+Given a similarity function M(x) : n → [0, ∞] that gives a score to a person, with the characteristic that two similar persons will have similar scores, we can sort all the persons by function M and compare a person n against only the W neighboring persons in the sorted array. The consequence of this approach is that similar persons are grouped together, and consequently, the larger the distance between two persons indicates a monotonic increase in their similarity difference. In order to choose the persons to connect, SNDG uses a geometric probability distribution that provides a probability for picking persons to connect with that are between 1 and W positions apart in the similarity ranking. The advantage of this window shortcut is that after sorting the data, it allows SNDG to generate edges using a fully sequential access pattern that needs little RAM resources since it only buffers W persons.
+Similarity functions and probability distribution functions over ranked distance drive what kind of persons
+will be connected with an edge, not how many. As stated above, the number of friends of a person is determined by a power-law distribution. The edges that will be connected to a person n, are selected by
+randomly picking the required number of edges according to the correlated probability distributions as discussed before. In the case that multiple correlations exist, another probability function is used to divide the intended number of edges between the various correlation dimensions. Thus, SNDG has a power-law distributed node degree, and a predictable (but not fixed) average split between the reasons for creating edges.
+Another parameter that is taken into consideration when generating the graph is random dimension. Generating edges between the most similar nodes in all the correlation dimensions is very restrictive: unlikely connections in a social network that the data model would not explain or make plausible, will occur in practice. This random noise is introduced in the generated data by creating a special correlation dimension where a random function can be used as a similarity metric along with a uniform probability function.
+
+## Entity Characteristics
+
+### Person
 
 * The value of a person’s identifier (id) is a unique number (integer) that is produced sequentially
 (0 <= Person.id < number of total zeros)   
@@ -196,7 +196,7 @@ ByCountry dictionaries. It defines a hierarchy of places (i.e, London is part of
 Europe) and is obtained by DBPedia.   
 
 
-##Implementation
+#Implementation
 
 The SNDG is implemented using the MapReduce parallel paradigm. In MapReduce, a Map function runs on different parts of the input data, in parallel and on many node clusters. This function processes the input data and produces for each result a key. Reduce functions then obtain this data and Reducers run in parallel on many cluster nodes. The produced key simply determines the Reducer to which the results are sent.
 
