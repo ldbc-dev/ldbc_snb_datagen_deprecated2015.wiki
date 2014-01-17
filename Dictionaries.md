@@ -30,12 +30,12 @@ Contains the abbreviation and the name of the country that its refer for. This i
 Used by IPAddressDictionary.java.
 
 Sample:
-
+```
 ac   United Kingdom academic institutions   
 ad   Andorra   
 ae   United Arab Emirates   
 af   Afghanistan   
-
+```
 
 ##dicCelebritiesByCountry.txt 
 Contains the countryId, the celebrityId and its cumulated probability of popularity within that country. Used to assign a celebrity of the same country of the person if available.
