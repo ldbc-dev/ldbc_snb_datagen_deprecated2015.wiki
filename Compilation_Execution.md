@@ -17,7 +17,6 @@ The LDBC data generator is configured by means of the params.init file, which is
     enableCompression: #**true** to generate gzipped output files. **false** otherwise.
 ```
 	
-This configuration will generate a database for the startYear-01-01 to the (startYear+numYears)-01-01 period activity in the simulated social network for the amount of users configurated.
 
 ##Execution
 
