@@ -14,7 +14,7 @@ The LDBC data generator is configured by means of the ldbc\_socialnet\_bm/ldbc\_
 	numYears: #The period of years.
 	serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
 	exportText: #**true** to generate the text for post and comments. **false** otherwise.
-enableCompression: #**true** to generate gzipped output files. **false** otherwise.
+        enableCompression: #**true** to generate gzipped output files. **false** otherwise.
 ```
 	
 This configuration will generate a database for the startYear-01-01 to the (startYear+numYears)-01-01 period activity in the simulated social network for the amount of users configurated.
