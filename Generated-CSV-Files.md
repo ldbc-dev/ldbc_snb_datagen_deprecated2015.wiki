@@ -8,7 +8,7 @@ The following files contain information about the different nodes of the graph.
 Contains information about the comments, such as the date of creation, the IP from which it was created, 
 the browser used and the content.
 
-    id(Long) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | content(String)    
+    id(Long) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | content(String) | length(Integer)   
 
 **forum.csv**
 
@@ -38,7 +38,7 @@ Contains information about the different places, such as the name, the url or th
 
 Contains information about the posts, such as the image file it contains, the creation date, the IP from which it was created, the browser used, the language or the content.
 
-    id(Long) | imageFile(String) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | language(String) | content(String)
+    id(Long) | imageFile(String) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | language(String) | content(String) | length(Integer)
 
 **tagclass.csv**
 
@@ -133,7 +133,13 @@ Contains the isLocatedIn relationships, between persons and places.
 
 Contains the knows relationships, between persons and persons.
 
-    Person.id(Long) | Person.id(Long)    
+    Person.id(Long) | Person.id(Long)  | creationDate(DateTime)
+
+**person_likes_comment.csv**
+
+Contains the likes relationships, between persons and comments. It also includes the creation date of the like.
+
+    Person.id(Long) | Post.id(Long) | creationDate(DateTime)  
 
 **person_likes_post.csv**
 
