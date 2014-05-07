@@ -140,5 +140,7 @@ rm $LDBC_SOCIALNET_DBGEN_HOME/target/ldbc_socialnet_dbgen.jar
 $HADOOP_HOME/bin/hadoop jar $LDBC_SOCIALNET_DBGEN_HOME/ldbc_socialnet_dbgen.jar $SIB_INPUT_DIR $SIB_OUTPUT_DIR $NUM_MACHINES $LDBC_SOCIALNET_DBGEN_HOME/ $DATA_OUTPUT_DIR
 
 ```
-In order to properly configure the run.sh script, only two variables have to be set. The first variable is HADOOP_HOME, which have to point to the folder where Hadoop was installed. Following our example, this folder is /home/user/hadoop-1.2.1.
-The second variable to set is the variable specifying the folder where the output data will be stored. This variable is SOCIALNET_DIR. Note that successive runs of Hadoop will overwrite the existing output files.
+The following variables are used to configure the script:
+* HADOOP_HOME: points to where Hadoop was installed. Following our example, this folder is home/user/hadoop-1.2.1.
+* SOCIALNET_DIR: points to where the output data will be stored.
+* NUM_MACHINES: sets the number of threads used for the execution.
