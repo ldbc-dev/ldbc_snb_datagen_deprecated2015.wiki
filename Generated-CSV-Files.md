@@ -1,4 +1,4 @@
-The Social Network Data Generator will create the following files
+This serializer creates the csv files for both entities, properties and relations.
 
 ### Node files
 The following files contain information about the different nodes of the graph.
