@@ -26,6 +26,8 @@ $ sh run.sh
 ```
 You can find instructions on how to setup the run.sh script in the [Configuration](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Configuration) section.
 
+### Pseudo-Distributed mode
+
 If you are running the LDBC data generator in Pseudo-Distributed mode, you will have to format and execute Hadoop services first. To format the Hadoop file system, go to your Hadoop installation folder and execute the following commands:
 
 ```
