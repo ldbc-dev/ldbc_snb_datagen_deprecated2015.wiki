@@ -16,6 +16,90 @@ Standalone mode is typically used for debugging purposes. It is a single threade
 
 ###Pseudo-Distributed###
 
-If your machine consists of a single node, with multiple cores/cpus and you want to take advantage of them, then we suggest to configure Hadoop in Pseudo-Distributed mode. This will increase the speed of data generation, to target larger datasets. Hadoop is configured by means of the files found into the /home/user/hadoop-1.2.1/conf folder.
+If your machine consists of a single node, with multiple cores/cpus and you want to take advantage of them, then we suggest to configure Hadoop in Pseudo-Distributed mode. This will increase the speed of data generation, to target larger datasets. Hadoop is configured by means of the files found into the /home/user/hadoop-1.2.1/conf folder. Only three files have to be edited: core-site.xml, hdfs-site.xml and mapred-site.xml.
 
-To Configure your hadoop machine or cluster, please visit here.
+**core-site.xml**
+
+This file contains the core configuration of hadoop. Your core-site.xml should look like this:
+```
+<configuration>
+     <property>
+         <name>fs.default.name</name>
+         <value>hdfs://localhost:9000</value>
+     </property>
+</configuration>
+```
+
+**mapred-site.xml**
+
+By means of this file we configure the mapreduce process. It should look like this:
+```
+<configuration>
+      <property>
+        <name>mapred.job.tracker</name>
+        <value>localhost:9001</value>
+    </property>
+    <property>
+        <name>mapred.child.java.opts</name>
+        <value>-Xmx16000m</value>
+    </property>
+    <property>
+      <name>mapred.task.timeout</name>
+        <value>1800000</value>
+    </property>
+    <property>
+      <name>mapred.child.ulimit</name>
+        <value>100000000</value>
+    </property>
+    <property>
+        <name>mapred.tasktracker.map.tasks.maximum</name>
+        <value>16</value>
+    </property>
+    <property>
+        <name>mapred.tasktracker.reduce.tasks.maximum</name>
+        <value>16</value>
+    </property>
+</configuration>
+```
+The mapred.child.java.opts is used to set the java options. In this case, we are increasing the size of the java heap, because hadoop and the data generator are memory intensive, specially for large dataset generation. Set the value according to the specifications of your machines, and increase it specially if you suffer from out of memory problems.
+The mapred.tasktracker.map.tasks.maximum and mapred.tasktracker.reduce.tasks.maximum are the maximum number of threads to perform map and reduce operations respectively, that Hadoop can create. By the default, Hadoop sets these values to one. If you want to take advantage of the multiple cores/processors of your machine, increase these values.
+
+**hdfs-site.xml**
+
+Is file is used to configure the Hadoop File System.
+
+```
+<configuration>
+    <property>
+        <name>dfs.replication</name>
+        <value>1</value>
+    </property>
+    <property>
+        <name>dfs.permissions</name>
+        <value>false</value>
+    </property>
+    <property>
+        <name>dfs.data.dir</name>
+        <value>/tmp/hdfs/data</value>
+    </property>
+    <property>
+        <name>dfs.name.dir</name>
+        <value>/tmp/hdfs/name</value>
+    </property>
+</configuration>
+```
+dfs.data.dir property specifies the directory where the data of the Hadoop file system will be stored. This IS NOT the file where to find your output data when the generator runs, but the folder where HDFS stores the HDFS files in its internal format. We suggest to set this property to point to a device with a large amount of space available around (500GB if you want to generate a 1M dataset).
+dfs.name.dir property specifies the directory where the Hadoop file system information and metadata will be stored.
+
+Finally, it is necessary to have access to localhost, in order to run Hadoop in Pseudo-Distributed mode. It is preferable, to be able to ssh to localhost without a passphrase. To check that, type the following:
+
+```
+$ ssh localhost
+```
+
+If you cannot ssh to localhost without a passphrase, execute the following commands:
+$ ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa 
+$ cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
+
+
+For more information about how to configure your Hadoop machine or cluster, please visit the official [page](http://hadoop.apache.org/docs/stable/index.html)
