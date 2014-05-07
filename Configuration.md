@@ -88,7 +88,7 @@ Is file is used to configure the Hadoop File System.
     </property>
 </configuration>
 ```
-dfs.data.dir property specifies the directory where the data of the Hadoop file system will be stored. This IS NOT the file where to find your output data when the generator runs, but the folder where HDFS stores the HDFS files in its internal format. We suggest to set this property to point to a device with a large amount of space available around (500GB if you want to generate a 1M dataset).
+dfs.data.dir property specifies the directory where the data of the Hadoop file system will be stored. This IS NOT the folder where to find your output data when the generator runs, but the folder where HDFS stores the HDFS files in its internal format. We suggest to set this property to point to a device with a large amount of space available around (500GB if you want to generate a 1M dataset).
 dfs.name.dir property specifies the directory where the Hadoop file system information and metadata will be stored.
 
 Finally, it is necessary to have access to localhost, in order to run Hadoop in Pseudo-Distributed mode. Furthermore, it is preferable to be able to ssh to localhost without a passphrase. To check that, type the following:
