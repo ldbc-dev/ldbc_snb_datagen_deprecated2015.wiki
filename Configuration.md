@@ -140,7 +140,7 @@ We provide a run.sh script to ease the execution of hadoop. This script looks li
  cp $LDBC_SOCIALNET_DBGEN_HOME/target/ldbc_socialnet_dbgen.jar $LDBC_SOCIALNET_DBGEN_HOME/
  rm $LDBC_SOCIALNET_DBGEN_HOME/target/ldbc_socialnet_dbgen.jar
   
- $HADOOP_HOME/bin/hadoop jar $LDBC_SOCIALNET_DBGEN_HOME/ldbc_socialnet_dbgen.jar $HADOOP_TMP_DIR $NUM_MACHINES $LDBC_SOCIALNET_DBGEN_HOME $DATA_OUTPUT_DIR
+ $HADOOP_HOME/bin/hadoop jar $LDBC_SOCIALNET_DBGEN_HOME/ldbc_socialnet_dbgen.jar $HADOOP_TMP_DIR         $NUM_MACHINES $LDBC_SOCIALNET_DBGEN_HOME $DATA_OUTPUT_DIR
 
 ```
 The following variables are used to configure the script:
