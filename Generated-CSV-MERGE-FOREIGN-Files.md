@@ -1,4 +1,4 @@
-The Social Network Data Generator will create the following files
+This serializer merges foreign keys of those relations with a cardinality of one, into the same file of the entity.
 
 ### Node files
 The following files contain information about the different nodes of the graph.
@@ -8,13 +8,13 @@ The following files contain information about the different nodes of the graph.
 Contains information about the comments, such as the date of creation, the IP from which it was created, 
 the browser used and the content.
 
-    id(Long) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | content(String)    
+  id(Long) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | content(String) | length(Integer) | creator(Long) | place(Integer) | replyOfPost(Long) | replyOfComment(Long)
 
 **forum.csv**
 
 Contains information about the forums, such as the title and the date of creation.
 
-    id(Long) | title(String) | creationDate(DateTime)    
+    id(Long) | title(String) | creationDate(DateTime) | moderator(Long)
 
 **organisation.csv**
 
@@ -26,7 +26,7 @@ Contains information about the organizations, such as the type (university or co
 
 Contains information about persons, such as the first and last names, the gender, the birthday, the date of creation, the IP from which it was created and the browser used.
 
-    id(Long) | firstName(String) | lastName(String) | gender(String) | birthday(Date) | creationDate(DateTime) | locationIP(String) | browserUsed(String)    
+    id(Long) | firstName(String) | lastName(String) | gender(String) | birthday(Date) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | place(Integer)
 
 **place.csv**
 
@@ -38,7 +38,7 @@ Contains information about the different places, such as the name, the url or th
 
 Contains information about the posts, such as the image file it contains, the creation date, the IP from which it was created, the browser used, the language or the content.
 
-    id(Long) | imageFile(String) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | language(String) | content(String)
+    id(Long) | imageFile(String) | creationDate(DateTime) | locationIP(String) | browserUsed(String) | language(String) | content(String) | length(Integer) | creator(Long) | Forum.id(Long) | place(Integer)
 
 **tagclass.csv**
 
@@ -69,35 +69,6 @@ Contains the emails each person has.
 ### Relationship files
 This files specify the relations between the different nodes.
 
-**comment_hasCreator_person.csv**
-
-Contains the hasCreator relationships, between comments and persons.
-
-    Comment.id(Long) | Person.id(Long)    
-
-**comment_isLocatedIn_place.csv**
-
-Contains the isLocatedIn relationships, between comments and places.
-
-    Comment.id(Long) | Place.id(Long)    
-
-**comment_replyOf_comment.csv**
-
-Contains the replyOf relationships, between comments and comments.
-
-    Comment.id(Long) | Comment.id(Long)    
-
-**comment_replyOf_post.csv**
-
-Contains the replyOf relationships, between comments and posts.
-
-    Comment.id(Long) | Post.id(Long)    
-
-**forum_containerOf_post.csv**
-
-Contains the containerOf relationships, between forums and posts.
-
-    Forum.id(Long) | Post.id(Long)    
 
 **forum_hasMember_person.csv**
 
@@ -105,11 +76,6 @@ Contains the hasMember relationships, between forums and persons.
 
     Forum.id|Person.id|joinDate    
 
-**forum_hasModerator_person.csv**
-
-Contains the hasModerator relationships, between forums and persons.
-
-    Forum.id(Long) | Person.id(Long)    
 
 **forum_hasTag_tag.csv**
 
@@ -123,17 +89,17 @@ Contains the hasInterest relationships, between persons and tags.
 
     Person.id(Long) | Tag.id(Long)    
 
-**person_isLocatedIn_place.csv**
-
-Contains the isLocatedIn relationships, between persons and places.
-
-    Person.id(Long) | Place.id(Long)    
-
 **person_knows_person.csv**
 
 Contains the knows relationships, between persons and persons.
 
-    Person.id(Long) | Person.id(Long)    
+    Person.id(Long) | Person.id(Long)  | creationDate(DateTime)
+
+**person_likes_comment.csv**
+
+Contains the likes relationships, between persons and comments. It also includes the creation date of the like.
+
+    Person.id(Long) | Post.id(Long) | creationDate(DateTime)  
 
 **person_likes_post.csv**
 
@@ -159,23 +125,11 @@ Contains the isPartOf relationships, between places and places.
 
     Place.id(Long) | Place.id(Long)    
 
-**post_hasCreator_person.csv**
-
-Contains the hasCreator relationships, between posts and persons.
-
-    Post.id(Long) | Person.id(Long)    
-
 **post_hasTag_tag.csv**
 
 Contains the hasTag relationships, between posts and tags.
 
     Post.id(Long) | Tag.id(Long)    
-
-**post_isLocatedIn_place.csv**
-
-Contains the isLocatedIn relationships, between posts and places.
-
-    Post.id(Long) | Place.id(Long)
 
 **tagclass_isSubclassOf_tagclass.csv**
 
