@@ -144,3 +144,4 @@ The following variables are used to configure the script:
 * HADOOP_HOME: points to where Hadoop was installed. Following our example, this folder is home/user/hadoop-1.2.1.
 * SOCIALNET_DIR: points to where the output data will be stored.
 * NUM_MACHINES: sets the number of threads used for the execution.
+* LDBC_SOCIALNET_DBGEN_HOME: points to the LDBC data generator folder.
