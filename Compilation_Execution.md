@@ -6,7 +6,7 @@ The compilation uses [Apache Maven 3](http://maven.apache.org) to automatically 
 
 ##Generator parameters
 
-The LDBC data generator is configured by means of the ldbc\_socialnet\_bm/ldbc\_socialnet\_dbgen/_params.init_ file. Set the parameters properly to meet your needs. This file has the following format.
+The LDBC data generator is configured by means of the params.init file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. This file has the following format.
 
 ```
 	numtotalUser: #The number of users the social network will have. It shoud be bigger than 1000.
@@ -33,7 +33,7 @@ If you are running the LDBC data generator in Pseudo-Distributed mode, you will 
 $ cd bin
 $ ./hadoop namenode -format
 ```
-Finally, to start the Hadoop services, go to your Hadoop installation folder and type:
+To start the Hadoop services, go to your Hadoop installation folder and type:
 
 ```
 $ cd bin
@@ -45,3 +45,5 @@ Now, you can run the run.sh script. Finally, to stop Hadoop, type:
 ```
 $ sh stop-all.sh
 ```
+
+The generated network will be output at the social_network folder hanging from the output folder set in the run.sh script.
