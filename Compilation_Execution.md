@@ -44,5 +44,5 @@ Now, you can run the run.sh script. Finally, to stop Hadoop, type:
 ```
 $ sh stop-all.sh
 ```
-
+For more information, please visit this **[page](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html)**
 The generated network will be output at the social_network folder hanging from the output folder set in the run.sh script.
