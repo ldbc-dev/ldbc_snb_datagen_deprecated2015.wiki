@@ -6,7 +6,7 @@ The LDBC data generator uses Apache Hadoop version 1.2.1 and we not guarantee co
 To install Hadoop, untar the hadoop-1.2.1.tar.gz to your /home/user folder (we will use /home/user for this example, but you can choose the folder that best fits your needs):
 ```
 cd /home/user
-tar cvfz hadoop-1.2.1.tar.gz
+$ tar cvfz hadoop-1.2.1.tar.gz
 ```
 This will create a directory named hadoop-1.2.1 in your home folder. Hadoop can be configured to run in three different modes: Standalone, Pseudo-Distributed and Distributed modes.
 
@@ -91,15 +91,22 @@ Is file is used to configure the Hadoop File System.
 dfs.data.dir property specifies the directory where the data of the Hadoop file system will be stored. This IS NOT the file where to find your output data when the generator runs, but the folder where HDFS stores the HDFS files in its internal format. We suggest to set this property to point to a device with a large amount of space available around (500GB if you want to generate a 1M dataset).
 dfs.name.dir property specifies the directory where the Hadoop file system information and metadata will be stored.
 
-Finally, it is necessary to have access to localhost, in order to run Hadoop in Pseudo-Distributed mode. It is preferable, to be able to ssh to localhost without a passphrase. To check that, type the following:
+Finally, it is necessary to have access to localhost, in order to run Hadoop in Pseudo-Distributed mode. Furthermore, it is preferable to be able to ssh to localhost without a passphrase. To check that, type the following:
 
 ```
 $ ssh localhost
 ```
 
 If you cannot ssh to localhost without a passphrase, execute the following commands:
+```
 $ ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa 
 $ cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
+```
+If you are not able to access without a passphrase, do not worry, but you will have to type three times the passphrese everytime you start or stop Hadoop :).
+
+### Distributed Mode ###
+
+For information on setting up fully-distributed, non-trivial clusters see [Cluster Setup] (http://hadoop.apache.org/docs/r1.2.1/cluster_setup.html).
 
 
 For more information about how to configure your Hadoop machine or cluster, please visit the official [page](http://hadoop.apache.org/docs/stable/index.html)
