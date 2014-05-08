@@ -7,4 +7,5 @@ The SNDG can serialize the following formats:
 * **[CSV_MERGE_FOREING](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Generated-CSV-MERGE-FOREIGN-Files)** (csv_merge_foreign)
 
 The generated network will be output at the social_network folder, hanging from the output folder set in the run.sh script.
+**IMPORTANT:** The LDBC data generator, automatically outputs the data into HDFS. If there is not a HDFS filesystem mounted in your machine, then the data will be output into your local filesystem.
 
