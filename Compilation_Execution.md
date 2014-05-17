@@ -6,14 +6,11 @@ The compilation uses [Apache Maven 3](http://maven.apache.org) to automatically 
 
 ##Generator parameters
 
-The LDBC data generator is configured by means of the params.init file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. This file has the following format.
+The LDBC data generator is configured by means of the params.ini file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. This file has the following format.
 
 ```
-	numtotalUser: #The number of users the social network will have. It shoud be bigger than 1000.
-	startYear: #The first year.
-	numYears: #The period of years.
+	scaleFactor: #The scale factor of the generated data (1, 10, 100, etc ...)
 	serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
-	exportText: #**true** to generate the text for post and comments. **false** otherwise.
     enableCompression: #**true** to generate gzipped output files. **false** otherwise.
 ```
 	
