@@ -6,14 +6,27 @@ The compilation uses [Apache Maven 3](http://maven.apache.org) to automatically 
 
 ##Generator parameters
 
-The LDBC data generator is configured by means of the params.ini file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. This file has the following format.
+The LDBC data generator is configured by means of the params.ini file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. There are two ways to configure the size of the desired data output: by setting the scale factor or by setting the number of persons, starting year and the number of years the data generated span. The params.ini file should look like the following:
+
+### Scale Factor
 
 ```
-	scaleFactor: #The scale factor of the generated data (1, 10, 100, etc ...)
-	serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
-    enableCompression: #**true** to generate gzipped output files. **false** otherwise.
+scaleFactor: #The scale factor of the generated data (1, 10, 100, etc ...)
+serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
+enableCompression: #**true** to generate gzipped output files. **false** otherwise.
 ```
-	
+
+### Number of persons, start year and number of years.
+
+```
+numPersons: #The number of persons the data generated will have.
+startYear: #The start activity year of the generated social network.
+numYears: #The number of years the generated activity will span.
+serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
+enableCompression: #**true** to generate gzipped output files. **false** otherwise.
+```
+
+If both the scale factor and the number of persons, start year and number of years are set, the scale factor option have a larger priority.
 
 ##Execution
 
