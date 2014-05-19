@@ -8,7 +8,7 @@ The compilation uses [Apache Maven 3](http://maven.apache.org) to automatically 
 
 The LDBC data generator is configured by means of the params.ini file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. There are two ways to configure the size of the desired data output: by setting the scale factor or by setting the number of persons, starting year and the number of years the data generated span. The params.ini file should look like the following:
 
-### Scale Factor
+### by Scale Factor
 
 ```
 scaleFactor: #The scale factor of the generated data (1, 10, 100, etc ...)
@@ -16,7 +16,7 @@ serializerType: #The serializer type has to be one of this three values: ttl (Tu
 enableCompression: #**true** to generate gzipped output files. **false** otherwise.
 ```
 
-### Number of persons, start year and number of years.
+### by Number of persons, start year and number of years.
 
 ```
 numPersons: #The number of persons the data generated will have.
