@@ -11,7 +11,7 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 
 | Option      | Default | Description |
 | ----------- |:-------:| -----------:|
-| scaleFactor | 1       | The scale factor to use            |
+| scaleFactor | 1       | The scale factor of the data to generate.|
 | serializer  | csv     |             |
    
 | Tables        | Are           | Cool  |
