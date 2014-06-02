@@ -138,6 +138,8 @@ if [ $PARAM_GENERATION -eq 1 ]
 then
 	mkdir -p substitution_parameters	
 	python paramgenerator/generateparams.py m0factors.txt m0friendList0.csv substitution_parameters/
+        rm -f m0factors.txt
+        rm -f m0friendList0.csv
 fi
 ```
 The following variables are used to configure the script:
