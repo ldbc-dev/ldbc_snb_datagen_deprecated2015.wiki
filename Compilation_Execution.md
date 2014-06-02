@@ -18,7 +18,7 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 | updateStreams | true  | Specifies to generate the update streams of the network. If set to false, then the update portion of the network is output as static |
 | numThreads  | 1 | Sets the number of threads to use. Only works for pseudo-distributed mode |
    
-IMPORTANT: If you want to generate a network with specific settings, then you should specify the following options:
+IMPORTANT: If you want to generate a network with a specific number of persons, years and start year, then you should specify the following options:
 
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
