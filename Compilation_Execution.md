@@ -12,7 +12,10 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
 | scaleFactor | 1       | The scale factor of the data to generate.|
-| serializer  | csv     | The format of the output data. Options are: csv, csv_merge_foreign, ttl            |
+| serializer  | csv     | The format of the output data. Options are: csv, csv_merge_foreign, ttl|
+| compressed  | false   | Specifies to compress the output data in gzip. |
+| outputDir   | ./      | Specifies the folder to output the data.|
+| updateStreams | true  | Specifies to generate the update streams of the network. If set to false, then the update portion of the network is output as static |
    
 | Tables        | Are           | Cool   |
 | ------------- |:-------------:| :----- |
