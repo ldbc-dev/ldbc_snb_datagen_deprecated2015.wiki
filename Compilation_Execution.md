@@ -16,12 +16,9 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 | compressed  | false   | Specifies to compress the output data in gzip. |
 | outputDir   | ./      | Specifies the folder to output the data.|
 | updateStreams | true  | Specifies to generate the update streams of the network. If set to false, then the update portion of the network is output as static |
+| numThreads  | 1 | Sets the number of threads to use. Only works for pseudo-distributed mode |
    
-| Tables        | Are           | Cool   |
-| ------------- |:-------------:| :----- |
-| col 3 is      | right-aligned | $1600  |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
 ### by Scale Factor
 
 ```
