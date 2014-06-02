@@ -8,6 +8,12 @@ The compilation uses [Apache Maven 3](http://maven.apache.org) to automatically 
 
 The LDBC data generator is configured by means of the params.ini file, which is found at the LDBC data generator root folder. Set the parameters properly to meet your needs. There are two ways to configure the size of the desired data output: by setting the scale factor or by setting the number of persons, starting year and the number of years the data generated span. The params.ini file should look like the following:
 
+
+Option | Default | Description
+scaleFactor | 1 | Specifies the scale factor of the data to generate.
+serializer | csv | Specifies the format of the output data. Options are csv, csv_merge_foreign and ttl.
+   
+
 ### by Scale Factor
 
 ```
@@ -57,4 +63,3 @@ Now, you can run the run.sh script. Finally, to stop Hadoop, type:
 $ sh stop-all.sh
 ```
 For more information, please visit this **[page](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html)**
-
