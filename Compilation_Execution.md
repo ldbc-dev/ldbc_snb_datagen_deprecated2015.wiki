@@ -11,7 +11,7 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
-| scaleFactor | 1       | The scale factor of the data to generate.|
+| scaleFactor | 1       | The scale factor of the data to generate. Possible values are: 1, 3, 10, 30, 100, 300 and 1000|
 | serializer  | csv     | The format of the output data. Options are: csv, csv_merge_foreign, ttl|
 | compressed  | false   | Specifies to compress the output data in gzip. |
 | outputDir   | ./      | Specifies the folder to output the data.|
