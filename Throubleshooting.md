@@ -4,7 +4,11 @@ The goal of this page is to frequent issues when executing the generator, and th
 
 **java.lang.throwable child error**
 
-This error arises specially when generating large datasets. Hadoop internally creates several files, threads and its memory footprint is often large. This issue usually appears when the linux ulimit settings are not set appropriately. To solve this problem, try to increase the limit in stack size, number of opened files and the number of created threads.
+This error arises specially when generating large datasets. Hadoop internally creates several files, threads and its memory footprint is often large. This issue usually appears when the linux ulimit settings are not set appropriately. To solve this problem, try to increase the following system limits:
+* stack size
+* number of opened files
+* number of maximum threads
+
 
 **java.lang.OutOfMemoryError**
 
