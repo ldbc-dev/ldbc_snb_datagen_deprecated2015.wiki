@@ -21,9 +21,9 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 IMPORTANT: If you want to generate a network with specific settings, then you should specify the following options:
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
-| numPersons | -       | The numeber of persons to generate |
-| numYears  | -     |  The amount of years of activity |
-| startYear  | -   | The start year of simulation. |
+| numPersons |        | The numeber of persons to generate |
+| numYears  |      |  The amount of years of activity |
+| startYear  |    | The start year of simulation. |
 
 Two examples of configuration files:
 
