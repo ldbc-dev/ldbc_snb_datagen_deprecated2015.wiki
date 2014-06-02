@@ -19,6 +19,7 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 | numThreads  | 1 | Sets the number of threads to use. Only works for pseudo-distributed mode |
    
 IMPORTANT: If you want to generate a network with specific settings, then you should specify the following options:
+
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
 | numPersons |        | The numeber of persons to generate |
