@@ -18,26 +18,40 @@ The LDBC data generator is configured by means of the params.ini file, which is 
 | updateStreams | true  | Specifies to generate the update streams of the network. If set to false, then the update portion of the network is output as static |
 | numThreads  | 1 | Sets the number of threads to use. Only works for pseudo-distributed mode |
    
+IMPORTANT: If you want to generate a network with specific settings, then you should specify the following options:
+| Option      | Default | Description |
+| ----------- |:-------:| :---------- |
+| numPersons | -       | The numeber of persons to generate |
+| numYears  | -     |  The amount of years of activity |
+| startYear  | -   | The start year of simulation. |
+
+Two examples of configuration files:
 
 ### by Scale Factor
 
 ```
-scaleFactor: #The scale factor of the generated data (1, 10, 100, etc ...)
-serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
-enableCompression: #**true** to generate gzipped output files. **false** otherwise.
+scaleFactor:30
+serializer:ttl
+compressed:true
+updateStreams:false
+outputDir:/home/user/output
+numThreads:4
 ```
 
 ### by Number of persons, start year and number of years.
 
 ```
-numPersons: #The number of persons the data generated will have.
-startYear: #The start activity year of the generated social network.
-numYears: #The number of years the generated activity will span.
-serializerType: #The serializer type has to be one of this three values: ttl (Turtle format), n3 (N3 format), csv (coma separated value), csv_merge_foreign (coma separated value).
-enableCompression: #**true** to generate gzipped output files. **false** otherwise.
+numPersons:100000
+numYears:3
+startYear:2010
+serializer:csv_merge_foreign
+compressed:false
+updateStreams:true
+outputDir:/home/user/output
+numThreads:4
 ```
 
-If both the scale factor and the number of persons, start year and number of years are set, the scale factor option have a larger priority.
+If both the scale factor and the number of persons, start year and number of years are set, numPersons, startYear and numYears have a higher priority.
 
 ##Execution
 
