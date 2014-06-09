@@ -55,7 +55,7 @@ Contains information about the different tags, such as the name and the url of t
 ### Property files
 This set of files contain the properties of the nodes.
 
-**person\_speaks\_language.csv**
+**person_speaks_language.csv**
 
 Contains the languages each person speaks.
     Person.id(Long) | language(Long)    
@@ -170,6 +170,12 @@ Contains the isPartOf relationships, between places and places.
 Contains the hasCreator relationships, between posts and persons.
 
     Post.id(Long) | Person.id(Long)    
+
+**comment_hasTag_tag.csv**
+
+Contains the hasTag relationships, between comments and tags.
+
+    Comment.id(Long) | Tag.id(Long)    
 
 **post_hasTag_tag.csv**
 
