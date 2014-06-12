@@ -6,7 +6,7 @@ The LDBC data generator uses Apache Hadoop version 1.2.1 and we not guarantee co
 To install Hadoop, untar the hadoop-1.2.1.tar.gz to your /home/user folder (we will use /home/user for this example, but you can choose the folder that best fits your needs):
 ```
 cd /home/user
-$ tar cvfz hadoop-1.2.1.tar.gz
+$ tar xvfz hadoop-1.2.1.tar.gz
 ```
 This will create a directory named hadoop-1.2.1 in your home folder. Hadoop can be configured to run in three different modes: Standalone, Pseudo-Distributed and Distributed modes.
 
