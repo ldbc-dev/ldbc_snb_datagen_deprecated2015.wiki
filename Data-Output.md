@@ -10,3 +10,7 @@ The generated network will be output at the social_network folder, hanging from 
 
 **IMPORTANT:** The LDBC data generator, automatically outputs the data into HDFS. If there is not a HDFS filesystem mounted in your machine, then the data will be output into your local filesystem.
 
+To copy the dataset from HDFS to your local file system, type:
+```
+/home/user/hadoop-1.2.1/bin/hadoop fs -copyToLocal src dst
+```
