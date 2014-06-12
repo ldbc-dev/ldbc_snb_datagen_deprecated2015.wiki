@@ -4,7 +4,7 @@ The SNDG can serialize the following formats:
 * **[Turtle](http://www.w3.org/TR/turtle/)** (ttl).
 * **[N3](http://www.w3.org/DesignIssues/Notation3)** (n3).
 * **[CSV](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Generated-CSV-Files)** (csv).
-* **[CSV_MERGE_FOREING](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Generated-CSV-MERGE-FOREIGN-Files)** (csv_merge_foreign)
+* **[CSV_MERGE_FOREIGN](https://github.com/ldbc/ldbc_socialnet_bm/wiki/Generated-CSV-MERGE-FOREIGN-Files)** (csv_merge_foreign)
 
 The generated network will be output at the social_network folder, hanging from the output folder set in the run.sh script.
 
