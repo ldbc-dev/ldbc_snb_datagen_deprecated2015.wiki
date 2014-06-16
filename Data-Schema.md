@@ -108,7 +108,7 @@ A directed relationship used to model the members of a forum.
 ## **hasModerator[Forum->Person]**
 A directed relationship used to model the person that is the moderator of a forum.
 
-## **hasTag[Post->Post]**
+## **hasTag[Message->Tag]**
 A directed relationship used to model the tags identifying the topics of a post.
 
 ## **hasTag[Forum->Tag]**
@@ -140,8 +140,10 @@ A directed relationship used to model the hierarchy of classes.
 
 ## **knows[Person<->Person]**
 An undirected relationship used to model the friendship relationships between persons.
+###Attributes
+*  creationDate: The date when the relation was established.
 
-## **likes[Person->Post]**
+## **likes[Person->Message]**
 A directed relationship used to model the likes of persons to posts.
 
 ### Attributes
@@ -161,5 +163,4 @@ A directed relationship used to model the companies where the person has worked.
 
 ###Attributes
 *  workFrom: The year from which the person has been working in the company.
-
 
