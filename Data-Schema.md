@@ -1,7 +1,7 @@
 The data schema of a benchmark defines the structure of the data generated in terms of entities,
 their relationships and their attributes. In the case of the LDBC SNDG, the dataset generated represents a snapshot of the activity of a social network for a period of time. The following figure describes the schema of the data generated using UML.
 
-![Data Schema UML](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/sndg_uml.png)
+![Data Schema UML](https://raw.github.com/wiki/ldbc/ldbc_socialnet_bm/images/schema.png)
 # Entities
 
 ## **City**
