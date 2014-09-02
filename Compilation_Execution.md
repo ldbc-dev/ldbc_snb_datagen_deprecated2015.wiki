@@ -22,7 +22,7 @@ IMPORTANT: If you want to generate a network with a specific number of persons, 
 
 | Option      | Default | Description |
 | ----------- |:-------:| :---------- |
-| numPersons |        | The numeber of persons to generate |
+| numPersons |        | The number of persons to generate |
 | numYears  |      |  The amount of years of activity |
 | startYear  |    | The start year of simulation. |
 
