@@ -20,12 +20,12 @@ Company is a sub-class of an Organization, and represents a company where person
 Continent is a sub-class of a Place, and represents a continent of the real world.
 
 ## **Country**
-Continent is a sub-class of a Place, and represents a continent of the real world.
+Continent is a sub-class of a Place, and represents a city of the real world.
 
 ## **Forum**
 Forum represents a group where persons join and post messages about a topic.
 
-### Atributes
+### Attributes
 *  title: The title of the forum.
 *  creationDate: The date when the forum was created.
 
