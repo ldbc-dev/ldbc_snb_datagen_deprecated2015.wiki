@@ -119,18 +119,18 @@ We provide a run.sh script to ease the execution of hadoop. This script looks li
 ```
  #!/bin/bash
 HADOOP_HOME=/home/user/hadoop-1.2.1 #change to your hadoop folder
-LDBC_SOCIALNET_DBGEN_HOME=/home/user/ldbc_socialnet_bm/ldbc_socialnet_dbgen #change to your ldbc_socialnet_dbgen folder 
+LDBC_SNB_DATAGEN_HOME=/home/user/ldbc_socialnet_bm/ldbc_socialnet_dbgen #change to your ldbc_socialnet_dbgen folder 
 
 export HADOOP_HOME
-export LDBC_SOCIALNET_DBGEN_HOME
+export LDBC_SNB_DATAGEN_HOME
 
 mvn clean
 mvn assembly:assembly
 
-cp $LDBC_SOCIALNET_DBGEN_HOME/target/ldbc_socialnet_dbgen.jar $LDBC_SOCIALNET_DBGEN_HOME/
-rm $LDBC_SOCIALNET_DBGEN_HOME/target/ldbc_socialnet_dbgen.jar
+cp $LDBC_SNB_DATAGEN_HOME/target/ldbc_socialnet_dbgen.jar $LDBC_SNB_DATAGEN_HOME/
+rm $LDBC_SNB_DATAGEN_HOME/target/ldbc_socialnet_dbgen.jar
 
-$HADOOP_HOME/bin/hadoop  jar LDBC_SOCIALNET_DBGEN_HOME/ldbc_socialnet_dbgen.jar LDBC_SOCIALNET_DBGEN_HOME/params.ini 
+$HADOOP_HOME/bin/hadoop  jar LDBC_SNB_DATAGEN_HOME/ldbc_socialnet_dbgen.jar LDBC_SNB_DATAGEN_HOME/params.ini 
 
 #parameter generation
 PARAM_GENERATION=1
@@ -144,6 +144,6 @@ fi
 ```
 The following variables are used to configure the script:
 * HADOOP_HOME: points to where Hadoop was installed. Following our example, this folder is home/user/hadoop-1.2.1.
-* LDBC_SOCIALNET_DBGEN_HOME: points to the LDBC data generator folder.
+* LDBC_SNB_DATAGEN_HOME: points to the LDBC data generator folder.
 
 Finally, open /home/user/hadoop-1.2.1/conf/hadoop-env.sh and set JAVA_HOME to point to your jdk folder.
