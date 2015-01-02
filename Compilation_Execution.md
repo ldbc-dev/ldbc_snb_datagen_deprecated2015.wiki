@@ -33,25 +33,28 @@ Two examples of configuration files:
 ### by Scale Factor
 
 ```
-scaleFactor:30
-serializer:ttl
-compressed:true
-updateStreams:false
-outputDir:/home/user/output
-numThreads:4
+ldbc.snb.datagen.scaleFactor:1
+ldbc.snb.datagen.serializer.compressed:false
+ldbc.snb.datagen.serializer.personSerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVPersonSerializer
+ldbc.snb.datagen.serializer.invariantSerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVInvariantSerializer
+ldbc.snb.datagen.serializer.personActivitySerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVPersonActivitySerializer
+ldbc.snb.datagen.generator.degreeDistribution:ldbc.snb.datagen.generator.distribution.FacebookDegreeDistribution
+ldbc.snb.datagen.numThreads:1
 ```
 
 ### by Number of persons, start year and number of years.
 
 ```
-numPersons:100000
-numYears:3
-startYear:2010
-serializer:csv_merge_foreign
-compressed:false
-updateStreams:true
-outputDir:/home/user/output
-numThreads:4
+ldbc.snb.datagen.numPersons:10000
+ldbc.snb.datagen.numYears:1
+ldbc.snb.datagen.startYear:2010
+ldbc.snb.datagen.serializer.compressed:false
+ldbc.snb.datagen.serializer.personSerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVPersonSerializer
+ldbc.snb.datagen.serializer.invariantSerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVInvariantSerializer
+ldbc.snb.datagen.serializer.personActivitySerializer:ldbc.snb.datagen.serializer.snb.interactive.CSVPersonActivitySerializer
+ldbc.snb.datagen.generator.degreeDistribution:ldbc.snb.datagen.generator.distribution.FacebookDegreeDistribution
+ldbc.snb.datagen.numThreads:1
+
 ```
 
 If both the scale factor and the number of persons, start year and number of years are set, numPersons, startYear and numYears have a higher priority.
