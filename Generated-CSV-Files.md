@@ -64,7 +64,7 @@ Contains the languages each person speaks.
 
 Contains the emails each person has.
 
-    Person.id(Long) | email(Long)    
+    Person.id(Long) | email(String)    
 
 ### Relationship files
 This files specify the relations between the different nodes.
