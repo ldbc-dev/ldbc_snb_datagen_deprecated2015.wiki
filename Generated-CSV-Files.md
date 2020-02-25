@@ -68,7 +68,8 @@ Contains the emails each person has.
     Person.id(Long) | email(String)    
 
 ### Relationship files
-This files specify the relations between the different nodes.
+
+These files specify the relations between the different nodes.
 
 **comment_hasCreator_person.csv**
 
@@ -104,7 +105,7 @@ Contains the containerOf relationships, between forums and posts.
 
 Contains the hasMember relationships, between forums and persons.
 
-    Forum.id|Person.id|joinDate    
+    Forum.id | Person.id | joinDate    
 
 **forum_hasModerator_person.csv**
 
@@ -194,7 +195,7 @@ Contains the isLocatedIn relationships, between posts and places.
 
 Contains the isSubclassOf relationships, between tagClasses.
 
-    TagClass.id|TagClass.id    
+    TagClass.id | TagClass.id    
 
 **tag_hasType_tagclass.csv**
 
