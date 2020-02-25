@@ -155,12 +155,12 @@ A directed relationship used to model the comments that reply a message.
 ## **studyAt[Person->University]**
 A directed relationship used to model where people has studied.
 
-###Attributes
+### Attributes
 *  classYear: The year when the person finished the studies in the university.
 
 ## **workAt[Person->Company]**
 A directed relationship used to model the companies where the person has worked.
 
-###Attributes
+### Attributes
 *  workFrom: The year from which the person has been working in the company.
 
